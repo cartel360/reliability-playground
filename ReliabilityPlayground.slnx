@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="backend/src/ReliabilityPlayground.Api/ReliabilityPlayground.Api.csproj" />
+    <Project Path="backend/src/ReliabilityPlayground.Application/ReliabilityPlayground.Application.csproj" />
+    <Project Path="backend/src/ReliabilityPlayground.Domain/ReliabilityPlayground.Domain.csproj" />
+    <Project Path="backend/src/ReliabilityPlayground.Infrastructure/ReliabilityPlayground.Infrastructure.csproj" />
+  </Folder>
+</Solution>
